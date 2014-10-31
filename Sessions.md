@@ -44,10 +44,7 @@ Talk to Victor about these first:
 
 # List of Requested Sessions
 
-* Running Facebook Groups
-  * Requested by: Victor @lablayers
-
-* Mahjong
+* Something mahjong related
   * Requested by: Victor @lablayers
 
 # List of Reserved Sessions
