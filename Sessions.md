@@ -46,47 +46,51 @@ If you're interested in hosting a session, please place your name, title, a twee
 
 The number of reservable sessions will initally be capped at 8 for the time being and they are on a first-come, first-serve basis (no saving spots!)
 
-* Kick-Off
+Up to 75% of the remaining sessions will be released in the weeks leading up to the event.
+
+The rest of the sessions (at leat 25%) will be filled on the morning of the event by the attendees. 
+
+* **Kick-Off**
   * Host: Victor Lourng
   * Description: An inspirational and informational speech to kick things off.
   * Additional Resources:
 
-* Session Title
+* **Session Title**
   * Host: ?
   * Description: ?
   * Additional Resources:
 
-* Session Title
+* **Session Title**
   * Host: ?
   * Description: ?
   * Additional Resources:
 
-* Session Title
+* **Session Title**
   * Host: ?
   * Description: ?
   * Additional Resources:
 
-* Session Title
+* **Session Title**
   * Host: ?
   * Description: ?
   * Additional Resources:
 
-* Session Title
+* **Session Title**
   * Host: ?
   * Description: ?
   * Additional Resources:
 
-* Session Title
+* **Session Title**
   * Host: ?
   * Description: ?
   * Additional Resources:
 
-* Session Title
+* **Session Title**
   * Host: ?
   * Description: ?
   * Additional Resources:
 
-* Session Title
+* **Session Title**
   * Host: ?
   * Description: ?
   * Additional Resources:
