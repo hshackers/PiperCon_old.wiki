@@ -4,22 +4,39 @@ The point
 
 A session
 
-## Acceptiable 
+## Acceptable examples 
 
 * Talk
 * Tutorial
-* Hack
-* Dis
-* Product demo
+* Sorcratic seminar
 * Panel
+* Yoga lession
 * Card game
 * Arts & crafts
+* Mini Hackathon
+* Product demo
 * User testing
+* Networking sessions
+
+## Talk to Victor first
 
 * Cheese tasting
   * 
-* Recruiting
+* Office tours
+  * 
 
-* Finding jobs
-* X-rated stuff
+## What's not allowed
 
+* Anything boring
+* Anything X-rated
+* Anything overly offensive
+* Cards Against Humanity
+* Wine tasting
+
+
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
