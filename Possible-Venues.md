@@ -7,13 +7,21 @@
 
 # Dates to ask for
 
+## Open weekends
+
 We are aiming for ClawsConf to happen one of these two dates:
-* All day on Saturday December 13
-* All day on Saturday December 20
+* All day on **Saturday December 13**
+* All day on **Saturday December 20**
 
 If none of these dates are available, try asking about these dates
-* All day on Saturday December 27 (holiday break, hampers ability to bring in guest speakers)
-* All day on Saturday Feburary 7 (conflicts with hackathons 6+ hours away form NYC)
+* All day on **Saturday December 27**
+  * (holiday break, hampers ability to bring in guest speakers)
+* All day on **Saturday Feburary 7**
+  * (conflicts with hackathons 6+ hours away form NYC)
+
+## Pricing
+
+We will try our best to find venues willing to host **40-100** high school students + adults for **free**, if not then we will try to find sponsors to foot the bill.
 
 # Potential Venues
 
