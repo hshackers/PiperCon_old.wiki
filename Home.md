@@ -1,4 +1,4 @@
-Welcome to the ClawsConf wiki! This is the collborative planning wiki for an upcoming conference happening on December 13 OR 20 in (Manhattan) New York City.
+Welcome to the ClawsConf wiki! This is the collborative planning wiki for an upcoming conference, organized by the community, happening on December 13 OR 20 in (Manhattan) New York City.
 
 # Subscribe to updates:
 
