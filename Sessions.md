@@ -1,4 +1,4 @@
-ClawsConf is a participant-driven event. We rely on 
+ClawsConf is a participant-driven event. We rely on participants to provide this unconference with content.
 
 # What is a session?
 
