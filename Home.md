@@ -14,6 +14,8 @@ Here are some ways to get involved:
 
 ### [Give/propose a session](https://github.com/hshackers/ClawsConf/wiki/Sessions)
 
+### Come design for us (soon.)
+
 # Subscribe to updates:
 
 Become an organizer by clicking the [https://github.com/hshackers/ClawsConf/watchers](https://github.com/hshackers/ClawsConf/watchers) button in the upper-right corner of the page.
