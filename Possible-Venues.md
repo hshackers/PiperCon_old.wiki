@@ -28,7 +28,26 @@ We will try our best to find venues willing to host **40-100** high school stude
 
 ## Space
 
-Along with that, 
+An ideal space would have **t2-4 rooms with seating capacity for at least half of the attendees** at any given time, and a **main hallway** with enough space for mingling between sessions, food, possibly and sponsor tables.
+
+Things a space MUST have:
+* Wifi
+* Restrooms
+* A wall to project things on
+* Space/tables for sponsors to set up
+* More space/tables to serve food and handle registration
+
+Things that would be strongly RECCOMENDED to have, but are not required:
+* Projections
+* Sound system
+* Kitchen access
+
+Things that are not required but would be cool:
+* Access to art supplies/printing
+* Dedicated chefs
+* Space for drones and chemistry experiments
+* [Ballpit](http://knowyourmeme.com/memes/events/dashcon)
+* An even bigger room that can fit all the attendees at once
 
 # Potential Venues
 
