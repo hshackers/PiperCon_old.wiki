@@ -28,7 +28,9 @@ We will try our best to find venues willing to host **40-100** high school stude
 
 ## Space
 
-An ideal space would have **t2-4 rooms with seating capacity for at least half of the attendees** at any given time, and a **main hallway** with enough space for mingling between sessions, food, possibly and sponsor tables.
+An ideal space would have **2-4 rooms with seating capacity for at least half of the attendees** at any given time, and a **main hallway** with enough space for mingling between sessions, food, possibly and sponsor tables.
+
+Also, try to find something in Manhattan and within reasonable distance from a subway station (or better yet... Penn Station!)
 
 Things a space MUST have:
 * Wifi
