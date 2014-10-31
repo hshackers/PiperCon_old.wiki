@@ -24,14 +24,16 @@ If a resource (like a pack of cards) is not provided by the venue, you are respo
 
 Recruiting (and begging for jobs) is allowed but please keep it to a minimum!
 
-### Talk to Victor first
+### Examples of sessions that require extended permissions:
+
+Talk to Victor for about these:
 
 * Cheese tasting
   * You'll need participants to disclose their allergies and sign a liability waiver.
 * Office tours
   * We will allow office tours if your have access to your office on weekends AND it's within reasonable walking distance from the venue.
 
-### What's not allowed
+### What's not allowed:
 
 * **Anything boring**
 * Anything X-rated
