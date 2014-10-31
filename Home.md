@@ -2,11 +2,9 @@ Welcome to the **ClawsConf** wiki! This is the collborative planning wiki for an
 
 **Before you proceed, [please read this excerpt from a wikipedia article about unconferences](https://github.com/hshackers/ClawsConf/wiki/What-is-an-unconference%3F)!**
 
-# Subscribe to updates:
+# Wiki Pages
 
-Become an organizer by clicking the [https://github.com/hshackers/ClawsConf/watchers](https://github.com/hshackers/ClawsConf/watchers) button in the upper-right corner of the page.
-
-# Ways to get involved:
+Here are some ways to get involved:
 
 ### [Check the issues list](https://github.com/hshackers/ClawsConf/issues)
 
@@ -15,3 +13,7 @@ Become an organizer by clicking the [https://github.com/hshackers/ClawsConf/watc
 ### [Sponsors for food and swag](https://github.com/hshackers/ClawsConf/wiki/Sponsors)
 
 ### [Give/propose a session](https://github.com/hshackers/ClawsConf/wiki/Sessions)
+
+# Subscribe to updates:
+
+Become an organizer by clicking the [https://github.com/hshackers/ClawsConf/watchers](https://github.com/hshackers/ClawsConf/watchers) button in the upper-right corner of the page.
