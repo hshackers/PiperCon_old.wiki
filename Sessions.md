@@ -1,42 +1,92 @@
-The point
+ClawsConf is a participant-driven event. We rely on 
 
-# What is a session
+# What is a session?
 
-A session
+A session is a 45 minute block of time where just about anything can happen. Well, almost anything.
 
-## Acceptable examples 
+If a resource (like a pack of cards) is not provided by the venue, you are responsible for either requesting it or providing it.
 
-* Talk
-* Tutorial
-* Sorcratic seminar
-* Panel
-* Yoga lession
-* Card game
-* Arts & crafts
-* Mini Hackathon
+### Examples of sessions:
+
+* Talks
+* Tutorials
+* Sorcratic seminars
+* Panels
+* Yoga lessons
+* Card/board games
+* Arts & Crafts
+* Mini hackathons
 * Product demo
 * User testing
 * Networking sessions
+* Live performances
+* [Wasting time on the internet](http://www.cnet.com/news/wasting-time-on-the-internet-is-a-real-ivy-league-college-class/)
 
-## Talk to Victor first
+Recruiting (and begging for jobs) is allowed but please keep it to a minimum!
+
+### Talk to Victor first
 
 * Cheese tasting
-  * 
+  * You'll need participants to disclose their allergies and sign a liability waiver.
 * Office tours
-  * 
+  * We will allow office tours if your have access to your office on weekends AND it's within reasonable walking distance from the venue.
 
-## What's not allowed
+### What's not allowed
 
-* Anything boring
+* **Anything boring**
 * Anything X-rated
 * Anything overly offensive
 * Cards Against Humanity
-* Wine tasting
+* Wine/Beer/Bar tasting
+* Property destruction
 
+# List of Reserved Sessions
 
+If you're interested in hosting a session, please place your name, title, a tweet-length description, and any additional resource you may need (if any.)
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+The number of reservable sessions will initally be capped at 8 for the time being and they are on a first-come, first-serve basis (no saving spots!)
+
+* Kick-Off
+  * Host: Victor Lourng
+  * Description: An inspirational and informational speech to kick things off.
+  * Additional Resources:
+
+* Session Title
+  * Host: ?
+  * Description: ?
+  * Additional Resources:
+
+* Session Title
+  * Host: ?
+  * Description: ?
+  * Additional Resources:
+
+* Session Title
+  * Host: ?
+  * Description: ?
+  * Additional Resources:
+
+* Session Title
+  * Host: ?
+  * Description: ?
+  * Additional Resources:
+
+* Session Title
+  * Host: ?
+  * Description: ?
+  * Additional Resources:
+
+* Session Title
+  * Host: ?
+  * Description: ?
+  * Additional Resources:
+
+* Session Title
+  * Host: ?
+  * Description: ?
+  * Additional Resources:
+
+* Session Title
+  * Host: ?
+  * Description: ?
+  * Additional Resources:
