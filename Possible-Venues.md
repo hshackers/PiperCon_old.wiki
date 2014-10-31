@@ -1,11 +1,14 @@
 # Deadlines
 
-* The deadline for **researching/brainstorming potential venues** is Tuesday November 4.
+* The deadline for **researching/brainstorming potential venues**
+  * ...is Tuesday November 4.
   * From there, we reach out to each venue, asking about availiability.
-* The deadline for **confirming a venue** with availiability (date, space, etc.) is Friday November 7.
-* The deadline for **booking a venue** is Wednesday November 12.
+* The deadline for **confirming a venue** with availiability (date, space, etc.)
+  * ...is Friday November 7.
+* The deadline for **booking a venue**
+  * ...is Wednesday November 12.
 
-# Dates to ask for
+# Detials to ask for
 
 ## Open weekends
 
@@ -22,6 +25,10 @@ If none of these dates are available, try asking about these dates
 ## Pricing
 
 We will try our best to find venues willing to host **40-100** high school students + adults for **free**, if not then we will try to find sponsors to foot the bill.
+
+## Space
+
+Along with that, 
 
 # Potential Venues
 
