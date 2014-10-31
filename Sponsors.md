@@ -2,7 +2,9 @@ We are looking for sponsors to help us with the event!
 
 We prefer swag and promo codes, but funding is cool as well! :smile: 
 
-# Things we need sponsors for (in order of priority)
+# Things we need sponsors for
+
+In order of priority:
 
 * Food
 * Speakers
@@ -11,15 +13,20 @@ We prefer swag and promo codes, but funding is cool as well! :smile:
 
 # Confirmed Sponsors
 
-* **Minor League Hacking**
-  * Providing: Event organization.
+* [**Minor League Hacking**](minorleaguehacking.com)
+  * Providing: Event host and organization!
   * Contact: Victor @lablayers
   * Person in charge of outreach: Victor @lablayers
 
-* **Stas**
-  * Providing: ?
-  * Contact: ?
-  * Person in charge of outreach: ?
+* [**Major League Hacking**](majorleaguehacking.com)
+  * Providing: Event organization.
+  * Contact: Swift @theycallmeswift
+  * Person in charge of outreach: Victor @lablayers
+
+* **Ticketleap**
+  * Providing: Registration
+  * Contact: Victor @lablayers
+  * Person in charge of outreach: Victor @lablayers
 
 # Potential Sponsors
 
@@ -34,7 +41,7 @@ We prefer swag and promo codes, but funding is cool as well! :smile:
   * Person in charge of outreach: ?
 
 * **DigitalOcean**
-  * Providing: SSD cloud hosting credits
+  * Providing: SSD butt hosting credits
   * Contact: ?
   * Person in charge of outreach: ?
 
