@@ -8,8 +8,8 @@ In order of priority:
 
 * Food (Deadline: December 6)
 * Speakers
-* Stickers (Deadline: December 6)
-* Shirts (Deadline: December 6)
+* Stickers (Deadline: December 1)
+* Shirts (Deadline: December 1)
 
 # Confirmed Sponsors
 
