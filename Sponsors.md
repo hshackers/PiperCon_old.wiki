@@ -6,10 +6,10 @@ We prefer swag and promo codes, but funding is cool as well! :smile:
 
 In order of priority:
 
-* Food
+* Food (Deadline: December 6)
 * Speakers
-* Stickers
-* Shirts
+* Stickers (Deadline: December 6)
+* Shirts (Deadline: December 6)
 
 # Confirmed Sponsors
 
