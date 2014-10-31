@@ -1,3 +1,5 @@
+# Issue #1: https://github.com/hshackers/ClawsConf/issues/1
+
 We need your help finding a place to host this event, otherwise ClawsConf won't be happening. Finding a venue will be our #1 priority at until we secure one. Once we secure a venue, we can proceed with reaching out to sponsors more easily and open registration earlier. 
 
 # Deadlines
