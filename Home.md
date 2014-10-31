@@ -25,3 +25,5 @@ Become an organize by clicking the [https://github.com/hshackers/ClawsConf/watch
 > Typically at an unconference, the agenda is created by the attendees at the beginning of the meeting. Anyone who wants to initiate a discussion on a topic can claim a time and a space. Unconferences typically feature open discussions rather than having a single speaker at the front of the room giving a talk, although any format is permitted. This form of conference is particularly useful when the attendees generally have a high level of expertise or knowledge in the field the conference convenes to discuss.
 
 Source: http://www.wikiwand.com/en/Unconference
+
+# [Back to Top](#)
