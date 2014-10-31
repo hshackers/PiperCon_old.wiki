@@ -1,4 +1,4 @@
-Welcome to the **ClawsConf** wiki! This is the collborative planning wiki for an upcoming unconference, organized by the community, happening on December 13 OR 20 in (Manhattan) New York City.
+Welcome to the **ClawsConf** wiki! This is the collborative planning wiki for an upcoming unconference, organized by the HS Hackers community, happening on December 13 OR 20 in (Manhattan) New York City.
 
 **Before you proceed, [please read this excerpt from a wikipedia article about unconferences](https://github.com/hshackers/ClawsConf/wiki/What-is-an-unconference%3F)!**
 
