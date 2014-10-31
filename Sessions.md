@@ -24,9 +24,9 @@ If a resource (like a pack of cards) is not provided by the venue, you are respo
 
 Recruiting (and begging for jobs) is allowed but please keep it to a minimum!
 
-### Examples of sessions that require extended permissions:
+### Examples that require express permission:
 
-Talk to Victor for about these:
+Talk to Victor about these first:
 
 * Cheese tasting
   * You'll need participants to disclose their allergies and sign a liability waiver.
