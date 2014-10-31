@@ -1,4 +1,4 @@
-Welcome to the ClawsConf wiki! This is the collborative planning wiki for an upcoming conference .
+Welcome to the ClawsConf wiki! This is the collborative planning wiki for an upcoming conference happening on December 13 OR 20 in (Manhattan) New York City.
 
 # Subscribe to updates:
 
@@ -8,7 +8,7 @@ Become an organize by clicking the [https://github.com/hshackers/ClawsConf/watch
 
 ### [Check the issues list](https://github.com/hshackers/ClawsConf/issues)
 
-### [Find us a venue](https://github.com/hshackers/ClawsConf/wiki/Venue)
+### [CRITICAL: Find us a venue](https://github.com/hshackers/ClawsConf/wiki/Venue)
 
 ### [Sponsors for food and swag](https://github.com/hshackers/ClawsConf/wiki/Sponsors)
 
