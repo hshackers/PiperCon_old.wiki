@@ -44,8 +44,11 @@ Talk to Victor about these first:
 
 # List of Requested Sessions
 
-* Something mahjong related
+* **Something mahjong related**
   * Requested by: Victor @lablayers
+
+* **Session idea**
+  * Requested by: Name
 
 # List of Reserved Sessions
 
