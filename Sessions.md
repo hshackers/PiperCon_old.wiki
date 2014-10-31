@@ -42,6 +42,14 @@ Talk to Victor about these first:
 * Wine/Beer/Bar tasting
 * Property destruction
 
+# List of Requested Sessions
+
+* Running Facebook Groups
+  * Requested by: Victor @lablayers
+
+* Mahjong
+  * Requested by: Victor @lablayers
+
 # List of Reserved Sessions
 
 If you're interested in hosting a session, please place your name, title, a tweet-length description, and any additional resource you may need (if any.)
