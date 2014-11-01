@@ -75,13 +75,13 @@ Things that are not required but would be cool:
   * Contact: [redacted by ^VL]
   * Person in charge of outreach: ^SD
 
-* **Venue 3**
-  * Website: http://www.example.com
-  * Location: ?
+* **Wix Lounge**
+  * Website: www.wix.com/lounge/new-york
+  * Location: 8th floor, 235 West 23rd Street, New York, NY
   * Open weekends: ?
   * Pricing: ?
-  * Contact: ?
-  * Person in charge of outreach: 
+  * Contact: [redacted by ^VL]
+  * Person in charge of outreach: ^SD
 
 * **Venue 4**
   * Website: http://www.example.com
