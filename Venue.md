@@ -65,15 +65,15 @@ Things that are not required but would be cool:
   * Open weekends: ?
   * Pricing: ?
   * Contact: [redacted by ^VL]
-  * Person in charge of outreach: 
+  * Person in charge of outreach: ^SD
 
-* **Venue 2**
-  * Website: http://www.example.com
-  * Location: ?
+* **Spotify**
+  * Website: http://www.businessinsider.com/take-a-tour-of-spotify-new-nyc-office-2014-7?op=1
+  * Location: 7th Floor, 45 W. 18th Street, New York, NY 
   * Open weekends: ?
   * Pricing: ?
-  * Contact: ?
-  * Person in charge of outreach: 
+  * Contact: [redacted by ^VL]
+  * Person in charge of outreach: ^SD
 
 * **Venue 3**
   * Website: http://www.example.com
@@ -84,6 +84,14 @@ Things that are not required but would be cool:
   * Person in charge of outreach: 
 
 * **Venue 4**
+  * Website: http://www.example.com
+  * Location: ?
+  * Open weekends: ?
+  * Pricing: ?
+  * Contact: ?
+  * Person in charge of outreach: 
+
+* **Venue 5**
   * Website: http://www.example.com
   * Location: ?
   * Open weekends: ?
