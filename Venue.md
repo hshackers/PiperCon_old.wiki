@@ -83,9 +83,9 @@ Things that are not required but would be cool:
   * Contact: [redacted by ^VL]
   * Person in charge of outreach: ^SD
 
-* **Venue 4**
-  * Website: http://www.example.com
-  * Location: ?
+* **YouTube Space NY**
+  * Website: https://www.youtube.com/yt/space/new-york.html
+  * Location: 75 9th Avenue, 5th Floor New York, NY 10011
   * Open weekends: ?
   * Pricing: ?
   * Contact: ?
