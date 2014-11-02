@@ -8,13 +8,13 @@ Remember: the earlier, the merrier!
 
 * The deadline for **researching/brainstorming potential venues**
   * ...is Tuesday November 4.
-  * From there, we reach out to each venue, asking about availiability.
-* The deadline for **confirming a venue** with availiability (date, space, etc.)
+  * From there, we reach out to each venue, asking about availability.
+* The deadline for **confirming a venue** with availability (date, space, etc.)
   * ...is Friday November 7.
 * The deadline for **booking a venue**
   * ...is Wednesday November 12.
 
-# Detials to ask for
+# Details to ask for
 
 ## Open weekends
 
@@ -25,7 +25,7 @@ We are aiming for ClawsConf to happen one of these two dates:
 If none of these dates are available, try asking about these dates
 * All day on **Saturday December 27**
   * (holiday break, hampers ability to bring in guest speakers)
-* All day on **Saturday Feburary 7**
+* All day on **Saturday February 7**
   * (conflicts with hackathons 6+ hours away form NYC)
 
 ## Pricing
@@ -45,7 +45,7 @@ Things a space MUST have:
 * Space/tables for sponsors to set up
 * More space/tables to serve food and handle registration
 
-Things that would be strongly RECCOMENDED to have, but are not required:
+Things that would be strongly RECOMMENDED to have, but are not required:
 * Projections
 * Sound system
 * Kitchen access
