@@ -6,9 +6,9 @@ We need your help finding a place to host this event, otherwise ClawsConf won't 
 
 Remember: the earlier, the merrier! 
 
-* ~The deadline for **researching/brainstorming potential venues**~
+* ~~The deadline for **researching/brainstorming potential venues**~~
   * ...is Tuesday November 4.
-  * From there, we reach out to each venue, asking about availability.
+  * **We are currently reaching out to each venue, asking about availability.**
 * The deadline for **confirming a venue** with availability (date, space, etc.)
   * ...is Friday November 7.
 * The deadline for **booking a venue**
