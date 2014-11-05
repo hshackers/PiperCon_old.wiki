@@ -88,8 +88,8 @@ Things that are not required but would be cool:
   * Location: 75 9th Avenue, 5th Floor New York, NY 10011
   * Open weekends: ?
   * Pricing: ?
-  * Contact: ?
-  * Person in charge of outreach: 
+  * Contact: [redacted]
+  * Person in charge of outreach: TB
 
 * **Venue 5**
   * Website: http://www.example.com
