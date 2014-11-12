@@ -62,7 +62,7 @@ The number of reservable sessions will initally be capped at 8 for the time bein
 
 Up to 75% of the remaining sessions will be released in the weeks leading up to the event.
 
-The rest of the sessions (at leat 25%) will be filled on the morning of the event by the attendees. 
+The rest of the sessions (at least 25%) will be filled on the morning of the event by the attendees. 
 
 * **Kick-Off**
   * Host: Victor Lourng
