@@ -47,6 +47,10 @@ Talk to Victor about these first:
 * **Something mahjong related**
   * Requested by: Victor @lablayers
 
+* **Let's just make something**
+  * X numbers of hackers. 1 room. 45 minutes to develop whatever stupid idea we want. Hilarity ensues.
+  * Requested by: Nelson @nsgomez
+
 * **Session idea**
   * Requested by: Name
 
