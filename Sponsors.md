@@ -50,8 +50,8 @@ In order of priority:
   * Contact: Shrav
   * Person in charge of outreach: ?
 
-* **AcmeCo**
-  * Providing: ?
+* **GitHub**
+  * Providing: oh god all the stickers
   * Contact: ?
   * Person in charge of outreach: ?
 
