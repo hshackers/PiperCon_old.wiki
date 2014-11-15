@@ -48,7 +48,7 @@ Talk to Victor about these first:
   * Requested by: Victor @lablayers
 
 * **Let's just make something**
-  * X numbers of hackers. 1 room. 45 minutes to develop whatever stupid idea we want. Hilarity ensues.
+  * X numbers of hackers. 1 room. 45 minutes to develop whatever stupid idea we want. Hilarity ensues. Come prepared with ideas.
   * Requested by: Nelson @nsgomez
 
 * **Session idea**
