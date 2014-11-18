@@ -91,9 +91,9 @@ Things that are not required but would be cool:
   * Contact: [redacted]
   * Person in charge of outreach: TB
 
-* **Venue 5**
-  * Website: http://www.example.com
-  * Location: ?
+* **General Assembly**
+  * Website: https://generalassemb.ly/
+  * Location: NYC
   * Open weekends: ?
   * Pricing: ?
   * Contact: ?
